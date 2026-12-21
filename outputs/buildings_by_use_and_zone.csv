@@ -1,0 +1,11 @@
+use,1%,0.2%,outside,All
+Agriculture,1,1,667,669
+Assembly,0,2,19,21
+Commercial,50,198,1845,2093
+Education,0,9,144,153
+Government,0,5,43,48
+Industrial,31,135,1692,1858
+Residential,852,2854,34543,38249
+Unclassified,46,175,1825,2046
+Utility and Misc,0,0,14,14
+All,980,3379,40792,45151
